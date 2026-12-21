@@ -1104,11 +1104,11 @@
 <circle cx="800" cy="132" r="7" fill="#fff"/>
 <g filter="url(#shadow)" font-family="Cantarell, Noto Sans, sans-serif">
 <text x="86" y="214" font-size="70" font-weight="800" letter-spacing="1" fill="url(#metal)">GENESIS <tspan fill="url(#vllm)">vLLM</tspan></text>
-<text x="90" y="262" font-size="27" font-weight="300" letter-spacing="7" fill="#cfd9e6">MUSE GLIMMER 1.5 30B</text>
+<text x="90" y="262" font-size="27" font-weight="700" letter-spacing="7" fill="#ffffff" stroke="#05070a" stroke-width="3" paint-order="stroke">MUSE GLIMMER 1.5 30B</text>
 <path d="M90,292 q12,-8 24,0 t24,0 t24,0 t24,0 t24,0 M90,304 q12,-8 24,0 t24,0 t24,0 t24,0 t24,0" fill="none" stroke="#6fb6ff" stroke-width="2.4" opacity=".75"/>
-<text x="230" y="305" font-size="19" font-weight="400" letter-spacing="3" fill="#8fa1b6">2× RTX 3090 · TP2</text>
+<text x="230" y="305" font-size="19" font-weight="700" letter-spacing="3" fill="#ffffff" stroke="#05070a" stroke-width="3" paint-order="stroke">2× RTX 3090 · TP2</text>
 <text x="1514" y="236" text-anchor="end" font-size="128" font-weight="800" fill="url(#num)" filter="url(#glow)">332+<tspan font-size="50" font-weight="400" fill="#f1e2c4" dx="14">tok/s</tspan></text>
-<text x="1512" y="284" text-anchor="end" font-size="21" font-weight="300" letter-spacing="5" fill="#cfd9e6">SINGLE-STREAM DECODE</text>
-<text x="1512" y="316" text-anchor="end" font-size="17" font-weight="400" letter-spacing="3" fill="#8fa1b6">ROTATED W4A8 · INT8 KV · DFLASH2 TREE · 1M CONTEXT</text>
+<text x="1512" y="284" text-anchor="end" font-size="21" font-weight="700" letter-spacing="5" fill="#ffffff" stroke="#05070a" stroke-width="3" paint-order="stroke">SINGLE-STREAM DECODE</text>
+<text x="1512" y="316" text-anchor="end" font-size="17" font-weight="700" letter-spacing="3" fill="#ffffff" stroke="#05070a" stroke-width="3" paint-order="stroke">ROTATED W4A8 · INT8 KV · DFLASH2 TREE · 1M CONTEXT</text>
 </g>
 </svg>
