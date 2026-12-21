@@ -1,4 +1,16 @@
+<p align="center">
+  <img src="assets/glimmer-banner.png" alt="Genesis vLLM for Muse Glimmer 1.5 30B: 332+ tok/s single-stream decode on 2x RTX 3090" width="100%">
+</p>
+
 # Genesis vLLM for Muse Glimmer 1.5 30B on two RTX 3090s
+
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![vLLM](https://img.shields.io/badge/vLLM-0.29.0-orange.svg)](https://github.com/vllm-project/vllm)
+[![Genesis](https://img.shields.io/badge/Genesis-ead9d6c-informational.svg)](https://github.com/blairq/genesis-vllm-patches)
+[![status](https://img.shields.io/badge/status-working-brightgreen.svg)](#known-issues)
+[![GPU](https://img.shields.io/badge/GPU-2%C3%97%20RTX%203090%20(sm__86)-purple.svg)](#test-machine)
+[![decode](https://img.shields.io/badge/decode-332%2B%20tok%2Fs-ff9a1a.svg)](#results)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-weights-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/SM-dev123/Muse-Glimmer-1.5-30B-Uncensored-Genesis-W4A8)
 
 **Weights on Hugging Face:**
 [Muse-Glimmer-1.5-30B-Uncensored-Genesis-W4A8](https://huggingface.co/SM-dev123/Muse-Glimmer-1.5-30B-Uncensored-Genesis-W4A8)
