@@ -1,0 +1,4 @@
+work/
+deploy/
+__pycache__/
+*.pyc
